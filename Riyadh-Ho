@@ -31,25 +31,18 @@
          Riyadh Office - 3.Accounts
          ======================= -->
     <Menu Name="3.Accounts">
-        <Unit Name="Samer Sulaiman-CFO - 140" Phone1="140" Phone2="" Phone3=""/>
-        <Unit Name="Sara Alzeer - Chief Accountant - 141" Phone1="141" Phone2="" Phone3=""/>
         <Unit Name="Nasraldeen Slah - Accounts - 142" Phone1="142" Phone2="" Phone3=""/>
         <Unit Name="Alaa Shahein - Accounts - 144" Phone1="144" Phone2="" Phone3=""/>
-        <Unit Name="Fahad Alamairah - Accounts - 145" Phone1="145" Phone2="" Phone3=""/>
-        <Unit Name="Ahmed Shaker - Cost Supervisor - 146" Phone1="146" Phone2="" Phone3=""/>
         <Unit Name="Ahmed Abdulhaleem - Accounts - 147" Phone1="147" Phone2="" Phone3=""/>
         <Unit Name="Muhamed Al Hadi Ali - Accounts - 152" Phone1="152" Phone2="" Phone3=""/>
         <Unit Name="Abdulaziz Almutairi - Accounts - 153" Phone1="153" Phone2="" Phone3=""/>
-        <Unit Name="Elgasim Ismail - Cash Collection - 156" Phone1="156" Phone2="" Phone3=""/>
-        <Unit Name="Mina Magdy - IA - 185" Phone1="185" Phone2="" Phone3=""/>
+        
     </Menu>
 
     <!-- =======================
          Riyadh Office - 4.Sales
          ======================= -->
     <Menu Name="4.Sales">
-        <Unit Name="Abdul Aziz Al Rasheed- Sales Consultant - 170" Phone1="170" Phone2="" Phone3=""/>
-        <Unit Name="Nader - Sales Manager - 171" Phone1="171" Phone2="" Phone3=""/>
         <Unit Name="Khalid Omar - Sales - 172" Phone1="172" Phone2="" Phone3=""/>
         <Unit Name="Reihan Aldosari - Sales Support - 195" Phone1="195" Phone2="" Phone3=""/>
     </Menu>
@@ -70,7 +63,6 @@
          ======================= -->
     <Menu Name="6.Procurement">
         <Unit Name="Ibtisam Jamaan - Purchasing - 182" Phone1="182" Phone2="" Phone3=""/>
-        <Unit Name="Jamal - Veterinary Services Manager - 183" Phone1="183" Phone2="" Phone3=""/>
     </Menu>
 
     <!-- =======================
