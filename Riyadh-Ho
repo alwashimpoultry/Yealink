@@ -81,7 +81,7 @@
          ======================= -->
     <Menu Name="8.T.BOY">
         <Unit Name="T-Boy Krishna - 199" Phone1="199" Phone2="" Phone3=""/>
-        <Unit Name="Reception - 192" Phone1="102" Phone2="" Phone3=""/>
+        <Unit Name="Reception" Phone1="102" Phone2="" Phone3=""/>
     </Menu>
 
 </YealinkIPPhoneBook>
