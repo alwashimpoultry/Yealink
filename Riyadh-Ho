@@ -53,6 +53,7 @@
          ======================= -->
     <Menu Name="5.HR">
         <Unit Name="HR Manager - 130" Phone1="130" Phone2="" Phone3=""/>
+        <Unit Name="AL Anoud HR - 105" Phone1="105" Phone2="" Phone3=""/>
         <Unit Name="Hadeel - Payroll Officer - 131" Phone1="131" Phone2="" Phone3=""/>
         <Unit Name="Sulman Al Harthy - 132" Phone1="132" Phone2="" Phone3=""/>
         <Unit Name="Dona Albijadi - HR - 133" Phone1="133" Phone2="" Phone3=""/>
@@ -79,6 +80,7 @@
          ======================= -->
     <Menu Name="8.T.BOY">
         <Unit Name="T-Boy Krishna - 199" Phone1="199" Phone2="" Phone3=""/>
+        <Unit Name="Reception - 192" Phone1="102" Phone2="" Phone3=""/>
     </Menu>
 
 </YealinkIPPhoneBook>
